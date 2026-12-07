@@ -13,7 +13,9 @@ var IMG={}; /* opcional: 'id|Cor':'img/foto.webp' troca a foto de uma cor */
 var mm=function(s){return parseFloat(s.replace('R$ ','').replace('.','').replace(',','.'))};
 var fm=function(v){return 'R$ '+v.toFixed(2).replace('.',',')};
 function byId(i){return PD.filter(function(p){return p.id==i})[0]}
-function art(p,c){var u=IMG[p.id+'|'+p.k[c][0]]||p.k[c][2];return u?'<img src="'+u+'" alt="'+p.n+'">':svg(p.s,p.k[c][1])}
+/* Fotos com aviso "Em breve": para tirar o aviso de uma peça, apague a linha dela aqui */
+var EMBREVE=['img/body-renda-preto.webp','img/body-tule-damasco.webp','img/macaquinho-vestido-branco.webp','img/macaquinho-vestido-vermelho.webp','img/saia-tule-preto.webp','img/vestido-curto-assimetrico-rosa.webp'];
+function art(p,c){var u=IMG[p.id+'|'+p.k[c][0]]||p.k[c][2];return u?'<img src="'+u+'" alt="'+p.n+'">'+(EMBREVE.indexOf(u)>-1?'<span class="eb">Em breve</span>':''):svg(p.s,p.k[c][1])}
 var toastT;function toast(m){var t=$('ptoast');t.textContent=m;t.classList.add('on');clearTimeout(toastT);toastT=setTimeout(function(){t.classList.remove('on')},2400)}
 var TN={nov:'Novidades',fav:'Favoritas',ped:'Meus pedidos'},tab='nov',idx=0,LN=0,tm;
 function items(){return PD.filter(function(p){return p.nov!==false})}

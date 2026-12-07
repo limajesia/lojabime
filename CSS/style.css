@@ -227,3 +227,9 @@ body::before{content:"";position:fixed;inset:-25%;z-index:-1;pointer-events:none
 
 /* ===== envio para o WhatsApp ===== */
 .cker{color:#c22;font-size:.9rem}.ckb input.bad{border-color:#d33}
+
+/* Aviso "Em breve" nas fotos das peças que ainda não chegaram */
+.art,.pa,.pth,.crt{position:relative}
+.eb{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:3;pointer-events:none;background:#ffffffe6;color:#0f2a5e;font-weight:800;font-size:.95rem;letter-spacing:.04em;text-transform:uppercase;padding:8px 18px;border-radius:99px;box-shadow:0 8px 22px rgba(12,42,92,.28);white-space:nowrap}
+.pa .eb{font-size:1.15rem;padding:10px 24px}
+.pth .eb,.crt .eb{display:none}
