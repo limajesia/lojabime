@@ -1,4 +1,4 @@
-:root{--bun:url("img/simbolo.png");--bg:#a9cdff;--ink:#081a3d;--blue:#1d4aa8;--b1:#4a78c4;--b2:#6f93cf;--ice:#e6edf8;--muted:#4b5f84;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root{--bun:url("../img/simbolo.png");--bg:#a9cdff;--ink:#081a3d;--blue:#1d4aa8;--b1:#4a78c4;--b2:#6f93cf;--ice:#e6edf8;--muted:#4b5f84;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
 *{box-sizing:border-box;margin:0}
 body{font-family:"Bricolage Grotesque",system-ui,sans-serif;background:linear-gradient(180deg,#e3ecf8 0,#b8cce8 40%,#d3e0f2 72%,#a9c0e2 100%);color:var(--ink);overflow-x:hidden}
